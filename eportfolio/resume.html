@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume | Chin Chun Hung</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-body: #fff5f1;
+        --text-main: #0f172a;
+        --accent-blue: #2563eb;
+        --gradient-peach: radial-gradient(circle at 80% 10%, rgba(37, 99, 235, 0.04) 0%, transparent 40%),
+          linear-gradient(180deg, #ffffff 0%, #fff1eb 100%);
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--bg-body);
+        background-image: var(--gradient-peach);
+        color: var(--text-main);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 50px;
+      }
+
+      /* Header Bar */
+      .viewer-header {
+        width: 100%;
+        padding: 20px 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid #e2e8f0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        margin-bottom: 40px;
+      }
+
+      .back-link {
+        text-decoration: none;
+        color: #64748b;
+        font-weight: 500;
+        font-size: 0.95rem;
+        transition: 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .back-link:hover { color: var(--accent-blue); }
+
+      .download-btn {
+        background: var(--text-main);
+        color: white;
+        padding: 10px 24px;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+      .download-btn:hover {
+        background: white;
+        color: var(--text-main);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        outline: 1px solid var(--text-main);
+      }
+
+      /* Resume Container */
+      .resume-container {
+        width: 100%;
+        max-width: 900px; /* Standard A4 width on screen */
+        padding: 0 20px;
+      }
+
+      .resume-image {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+        box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.15);
+        border: 1px solid #e2e8f0;
+        background: white; /* Fallback if image is transparent */
+      }
+
+      @media (max-width: 600px) {
+        .viewer-header { padding: 15px; }
+        .download-btn { padding: 8px 16px; font-size: 0.85rem; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="viewer-header">
+    <a href="index.html" class="back-link" style="color: var(--accent-blue);">← Back to Portfolio</a>
+      <a href="/images/resume.png" download="ChinChunHung_Resume" class="download-btn">Download File</a>
+    </div>
+
+    <div class="resume-container">
+      <img src="/images/resume.png" alt="Chin Chun Hung Resume" class="resume-image">
+    </div>
+
+  </body>
+</html>
